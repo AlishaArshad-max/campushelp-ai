@@ -1,134 +1,256 @@
-﻿type,title,aliases,office,location,documents,steps,deadline,contact,verified_from,date_verified
-procedure,Lost student ID card,lost card; lost ID; ID replace; ID card replacement; student card; card kho gaya; card gum; card gum ho gaya; ID gum,Admissions Office,NOT CONFIRMED,An application and a photograph (both are required).,Report the loss to the Admissions Office and submit an application together with a photograph.,A replacement fee of Rs. 500 is charged.,NOT CONFIRMED,Kinnaird Administration,
-fees,Fee challan: Where to get it,challan; fee challan; fee voucher; challan kahan se milega,"Fee Counter, Accounts Office",NOT CONFIRMED,NOT CONFIRMED,Fee challans are issued by the Fee Counter of the Accounts Office.,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-fees,Fee challan: Where to pay it,challan; fee challan; fee voucher; challan kahan se milega; payment; pay fee; bank; banking app,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"Payment can be made at the Bank of Punjab booth near Gate 1, at a bank branch, in cash, or through a banking app.",NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-fees,Fee challan: Correcting a mistake,challan; fee challan; fee voucher; challan kahan se milega; challan correction; challan mistake; wrong challan,Dean's Office,NOT CONFIRMED,A written application to the Dean's Office.,Submit a written application to the Dean's Office. The Dean approves and signs the application. The Fee Counter then issues a corrected challan.,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-fees,Fee challan: If the challan is lost,challan; fee challan; fee voucher; challan kahan se milega; lost challan; challan gum,"Fee Counter, Accounts Office",NOT CONFIRMED,NOT CONFIRMED,"If a challan is lost, the Fee Counter issues a new one.",NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-fees,Fee installments,installment; instalment; fee due date; second installment; late fine; fine; last date; fee deadline,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"Fees may be paid in two installments, or in a maximum of three. Due dates are stated on the challan and on the signed installment application. A late fine of Rs. 50 per day applies.",NOT CONFIRMED,Kinnaird Administration,
-procedure,Admission-proof form,admission proof; proof of admission; admission letter; enrollment proof; admission form,Registrar Office and Admissions Office,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-procedure,Hostel allotment,hostel; hostel admission; hostel room; hostel documents; hostel fee; hostel ke documents,NOT CONFIRMED,NOT CONFIRMED,"The student's CNIC (or B-Form if under 18), the father's CNIC, permanent address details, and the Matric result card (intermediate students), Intermediate result card (undergraduate students) or transcript (graduate students).","Hostel accommodation is for students who have secured admission to intermediate, undergraduate or graduate programmes and who live outside Lahore. Students apply at the time of admission. Applicants are interviewed, and students are then selected for the hostel. A student who is not allotted a hostel at the first attempt may submit an application to the Principal.","Applications are made at the time of admission. For hostel fee details and any changes or updates, please contact the Finance Office.",NOT CONFIRMED,Kinnaird Administration,
-procedure,Transcript application,transcript; transcript kaise banwayen; degree transcript,Registrar Office,NOT CONFIRMED,A written application and clearance of all outstanding dues.,Apply at the Registrar Office with a written application and clearance of all outstanding dues. Processing takes a minimum of one week.,Processing time: a minimum of one week.,NOT CONFIRMED,Kinnaird Administration,
-procedure,Character certificate,character certificate; character cert; certificate,Registrar Office,NOT CONFIRMED,An application signed by the Head of Department.,Submit an application signed by your Head of Department at the Registrar Office.,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-procedure,Medical emergency,medical; medical emergency; health room; emergency; doctor; ambulance; tabiyat kharab,Health Room,Near the Kinnaird Cafe,NOT CONFIRMED,"In a medical emergency, go to the Health Room.",NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-procedure,Course registration and timetable,registration; course registration; timetable; time table; class schedule; add drop; CMS; spring registration; fall registration,"Admissions Office (for registration deadlines, problems and add/drop dates)",NOT CONFIRMED,NOT CONFIRMED,Registration opens at the start of each semester and closes within 10 days. Students register through their CMS portal. The timetable is published on each student's CMS portal.,"Fall semester registration closed on 28 August 2026. For spring semester registration deadlines, please contact the Admissions Office.",NOT CONFIRMED,Kinnaird Administration,
-room,Student Council Room,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art A,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art B,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art C,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art D,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art E,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art F,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art G,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art H,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art I,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art J,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art K,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art M,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art N,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Art P,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB1,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB2,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB3,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB4,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB5,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB6,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB7,Main Lab,NOT CONFIRMED,"New Block (NB), Ground Floor. Also known as: Main Lab",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB8,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB34,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB35,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,IT Room,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB9,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB10,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB11,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB12,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB13,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB14,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB15,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Media Lab,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Computer Lab (New Block),,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB20,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Conference Room,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB21,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB22,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB23,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB24,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB27,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB28,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB32,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB33,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB36,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB37,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB30,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB31,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Exam Cell,Examination Cell,NOT CONFIRMED,"New Block (NB), First Floor. Also known as: Examination Cell",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB18,,NOT CONFIRMED,"New Block (NB), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,NB19,,NOT CONFIRMED,"New Block (NB), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Fine Arts and Textile Department,,NOT CONFIRMED,"New Block (NB), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science Y,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,BS Research Lab,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science Z,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Electronics Room,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Physics Office,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Chemistry Lab (inside),,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Chemistry Lab 1 (outside),,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Botany Lab 2 (outside),,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science Staff Room (outside),,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Biochemistry Department (outside),,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Department of Education,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science S,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Botany Lab,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Zoology Lab,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science X,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science R,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science V,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Physics Lab 1,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science 6,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science 7,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science 8,,NOT CONFIRMED,"Science Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science 9,,NOT CONFIRMED,"Science Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science 10,,NOT CONFIRMED,"Science Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Science 11,,NOT CONFIRMED,"Science Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Lecture Hall A,,NOT CONFIRMED,"Amaltas Block (AML), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 1,,NOT CONFIRMED,"Amaltas Block (AML), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 2,,NOT CONFIRMED,"Amaltas Block (AML), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 3,,NOT CONFIRMED,"Amaltas Block (AML), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 4,,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 5,Psychology Lab 1,NOT CONFIRMED,"Amaltas Block (AML), First Floor. Also known as: Psychology Lab 1",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 6,Psychology Lab 2,NOT CONFIRMED,"Amaltas Block (AML), First Floor. Also known as: Psychology Lab 2",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 7,,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 8,,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Video Conferencing Room,,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Computer Lab (Amaltas Block),,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 9,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 10,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 11,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,AML 12,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Lecture Hall B,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Examination Hall,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Radio Station,,NOT CONFIRMED,"Amaltas Block (AML), Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 001,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 002,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 003,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 004,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 005,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 006,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 007,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Kinnaird Library,,NOT CONFIRMED,"LC Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Digital Library,,NOT CONFIRMED,"LC Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,Biotechnology Lab,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 204,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 205,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 206,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 207,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 208,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 304,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 305,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 306,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 307,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 308,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 310,Computer Lab (LC Block),NOT CONFIRMED,"LC Block, Third Floor. Also known as: Computer Lab (LC Block)",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 404,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 405,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 406,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 407,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
-room,LC 408,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Kinnaird Administration,
+type,title,aliases,category,question,office,location,documents,steps,deadline,contact,details,verified_from,date_verified
+procedure,Lost student ID card,lost card; lost ID; ID replace; ID card replacement; student card; card kho gaya; card gum; card gum ho gaya; ID gum,Student Services and Documentation,I lost my student ID card. What should I do?,Admissions Office,NOT CONFIRMED,An application and a photograph (both are required).,Report the loss to the Admissions Office and submit an application together with a photograph.,A replacement fee of Rs. 500 is charged.,Admissions email: admissions@kinnaird.edu.pk. Telephone: +92 42 99203781.,,Kinnaird Administration,
+procedure,Admission-proof form,admission proof; proof of admission; admission letter; enrollment proof; admission form,Student Services and Documentation,Where can I get an admission-proof form?,Registrar Office and Admissions Office,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Admissions email: admissions@kinnaird.edu.pk. Telephone: +92 42 99203781.,,Kinnaird Administration,
+procedure,Transcript application,transcript; transcript kaise banwayen; degree transcript,Student Services and Documentation,How do I apply for a transcript?,Registrar Office,NOT CONFIRMED,A written application and clearance of all outstanding dues.,Apply at the Registrar Office with a written application and clearance of all outstanding dues. Processing takes a minimum of one week.,Processing time: a minimum of one week.,NOT CONFIRMED,,Kinnaird Administration,
+procedure,Character certificate,character certificate; character cert; certificate,Student Services and Documentation,How do I get a character certificate?,Registrar Office,NOT CONFIRMED,An application signed by the Head of Department.,Submit an application signed by your Head of Department at the Registrar Office.,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+procedure,Medical emergency,medical; medical emergency; health room; emergency; doctor; ambulance; tabiyat kharab,Student Services and Documentation,What should I do in a medical emergency?,Health Room,Near the Kinnaird Cafe,NOT CONFIRMED,"In a medical emergency, go to the Health Room.",NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+fees,Fee challan: Where to get it,challan; fee challan; fee voucher; challan kahan se milega,Fee Payment and Installments,Where do I get my fee challan?,"Fee Counter, Accounts Office",NOT CONFIRMED,NOT CONFIRMED,Fee challans are issued by the Fee Counter of the Accounts Office.,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+fees,Fee challan: Where to pay it,challan; fee challan; fee voucher; challan kahan se milega; payment; pay fee; bank; banking app,Fee Payment and Installments,Where and how can I pay my fee challan?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"Payment can be made at the Bank of Punjab booth near Gate 1, at a bank branch, in cash, or through a banking app.",NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+fees,Fee challan: Correcting a mistake,challan; fee challan; fee voucher; challan kahan se milega; challan correction; challan mistake; wrong challan,Fee Payment and Installments,What if there is a mistake on my fee challan?,Dean's Office,NOT CONFIRMED,A written application to the Dean's Office.,Submit a written application to the Dean's Office. The Dean approves and signs the application. The Fee Counter then issues a corrected challan.,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+fees,Fee challan: If the challan is lost,challan; fee challan; fee voucher; challan kahan se milega; lost challan; challan gum,Fee Payment and Installments,What if I lose my fee challan?,"Fee Counter, Accounts Office",NOT CONFIRMED,NOT CONFIRMED,"If a challan is lost, the Fee Counter issues a new one.",NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+fees,Fee installments,installment; instalment; fee due date; second installment; late fine; fine; last date; fee deadline,Fee Payment and Installments,How do fee installments work?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"Fees may be paid in two installments, or in a maximum of three. Due dates are stated on the challan and on the signed installment application. A late fine of Rs. 50 per day applies.",NOT CONFIRMED,,Kinnaird Administration,
+procedure,Hostel: Eligibility,hostel; hostel allotment; hostel admission; hostel room; eligible; who can apply,Hostel Accommodation,Who is eligible for hostel accommodation?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"Hostel accommodation is for students who have secured admission to intermediate, undergraduate or graduate programmes and who live outside Lahore.",Kinnaird Administration,
+procedure,Hostel: How to apply,hostel; hostel allotment; hostel admission; hostel room; apply; interview; application dates,Hostel Accommodation,How do I apply for hostel accommodation?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"Students apply at the time of their admission. Applicants are interviewed, and students are then selected for hostel accommodation.",Kinnaird Administration,
+procedure,Hostel: Required documents,hostel; hostel allotment; hostel admission; hostel room; hostel documents; hostel ke documents; CNIC; B-Form,Hostel Accommodation,What documents are required for the hostel?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"The following documents are required:
+
+- The student's CNIC (or B-Form if under 18)
+- The father's CNIC
+- Permanent address details
+- Matric result card (intermediate students)
+- Intermediate result card (undergraduate students)
+- Transcript (graduate students)",Kinnaird Administration,
+procedure,Hostel: If you are not allotted a room,hostel; hostel allotment; hostel admission; hostel room; not allotted; hostel nahi mila; principal,Hostel Accommodation,What if I am not allotted a hostel?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,A student who is not allotted a hostel at the first attempt may submit an application to the Principal.,Kinnaird Administration,
+procedure,Hostel: Fees,hostel; hostel allotment; hostel admission; hostel room; hostel fee; hostel charges,Hostel Accommodation,How much is the hostel fee?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"For hostel fee details and any changes or updates, please contact the Finance Office.",Kinnaird Administration,
+procedure,Registration: Dates,registration; course registration; timetable; time table; class schedule; add drop; CMS; spring registration; fall registration,Course Registration and Timetables,When does course registration open and close?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Admissions email: admissions@kinnaird.edu.pk. Telephone: +92 42 99203781.,"Registration opens at the start of each semester and closes within 10 days. Students register through their CMS portal.
+
+Fall semester registration closed on 28 August 2026. For spring semester registration deadlines, please contact the Admissions Office.",Kinnaird Administration,
+procedure,Registration: Timetable,registration; course registration; timetable; time table; class schedule; add drop; CMS; spring registration; fall registration; where is my timetable,Course Registration and Timetables,Where can I find my timetable?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,The timetable is published on each student's CMS portal.,Kinnaird Administration,
+procedure,Registration: Problems and add/drop dates,registration; course registration; timetable; time table; class schedule; add drop; CMS; spring registration; fall registration; registration problem,Course Registration and Timetables,Who should I contact about registration problems or add/drop dates?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,Admissions email: admissions@kinnaird.edu.pk. Telephone: +92 42 99203781.,Please contact the Admissions Office for registration problems and add/drop dates.,Kinnaird Administration,
+programme,Intermediate programmes,programmes; programs; degree; degrees; courses offered; offered; subjects; intermediate; FSc; F.Sc; ICS; I.Com; ICom; FA; pre-medical; pre-engineering; general science; humanities,Academic Programmes,Which intermediate programmes does Kinnaird offer?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"| Programme | Available groups |
+|---|---|
+| F.Sc. | Pre-Medical |
+| F.Sc. | Pre-Engineering |
+| ICS | Computer Science with Physics |
+| ICS | Computer Science with Statistics |
+| I.Com | Commerce |
+| FA | Humanities |
+| General Science | General Science |
+
+**Subjects in each group**
+
+- F.Sc. Pre-Medical: Biology, Chemistry, Physics.
+- F.Sc. Pre-Engineering: Mathematics, Chemistry, Physics.
+- ICS (Computer Science with Physics): Mathematics, Computer Science, Physics.
+- ICS (Computer Science with Statistics): Mathematics, Computer Science, Statistics.
+- I.Com: Accounting, Economics, Commerce and Business Mathematics.
+- FA Humanities: Psychology, Economics, Education, Fine Arts, Geography, History, Languages, Mathematics, Statistics and other elective subjects.",Kinnaird website,
+programme,Undergraduate programmes: Arts and Humanities,programmes; programs; degree; degrees; courses offered; offered; subjects; undergraduate; BS; bachelor; faculty of arts and humanities; arts; humanities; linguistics; english; urdu; education; B.Ed; fine arts; BFA; design; textile; fashion; media,Academic Programmes,Which undergraduate programmes are offered in the Faculty of Arts and Humanities?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"**Faculty of Arts and Humanities**
+
+- BS Applied Linguistics
+- BS English Language & Literature
+- BS Urdu Literature
+- Bachelor of Education (B.Ed.)
+- Bachelor of Fine Arts (BFA)
+- Bachelor of Design: Textile Design
+- Bachelor of Design: Fashion Design
+- BS Media Studies / Media & Communication Studies",Kinnaird website,
+programme,Undergraduate programmes: Life Sciences,programmes; programs; degree; degrees; courses offered; offered; subjects; undergraduate; BS; bachelor; faculty of life sciences; life sciences; biology; biochemistry; biotechnology; botany; nutrition; food science; genetics; horticulture; zoology,Academic Programmes,Which undergraduate programmes are offered in the Faculty of Life Sciences?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"**Faculty of Life Sciences**
+
+- BS Biology
+- BS Biochemistry
+- BS Biotechnology
+- BS Botany
+- BS Food Science & Human Nutrition
+- BS Genetics
+- BS Horticulture
+- BS Zoology",Kinnaird website,
+programme,Undergraduate programmes: Mathematical and Physical Sciences,programmes; programs; degree; degrees; courses offered; offered; subjects; undergraduate; BS; bachelor; faculty of mathematical and physical sciences; chemistry; computer science; CS; environmental sciences; geography; mathematics; physics; statistics,Academic Programmes,Which undergraduate programmes are offered in the Faculty of Mathematical and Physical Sciences?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"**Faculty of Mathematical and Physical Sciences**
+
+- BS Chemistry
+- BS Computer Science
+- BS Environmental Sciences
+- BS Geography
+- BS Mathematics
+- BS Physics
+- BS Statistics",Kinnaird website,
+programme,Undergraduate programmes: Social Sciences and Law,programmes; programs; degree; degrees; courses offered; offered; subjects; undergraduate; BS; bachelor; faculty of social sciences and law; accounting; finance; psychology; economics; international relations; political science; sports; physical education; business; BBA; law; LLB,Academic Programmes,Which undergraduate programmes are offered in the Faculty of Social Sciences and Law?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"**Faculty of Social Sciences and Law**
+
+- BS Accounting & Finance
+- BS Psychology
+- BS Economics
+- BS International Relations
+- BS Political Science
+- BS Sports Sciences & Physical Education
+- Bachelor of Business Studies / Business Administration
+- Bachelor of Laws (LLB)",Kinnaird website,
+programme,Postgraduate programmes (M.Phil and MS),programmes; programs; degree; degrees; courses offered; offered; subjects; postgraduate; graduate; MPhil; M.Phil; MS; masters; master's,Academic Programmes,Which postgraduate programmes (M.Phil and MS) does Kinnaird offer?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"1. M.Phil Accounting & Finance
+2. M.Phil Applied Linguistics
+3. M.Phil Biochemistry
+4. M.Phil Biotechnology
+5. M.Phil Business Administration
+6. M.Phil Chemistry
+7. MS Clinical Psychology
+8. MS Computer Science
+9. M.Phil Education
+10. M.Phil English Literature
+11. M.Phil Environmental Sciences
+12. M.Phil Food Science & Human Nutrition
+13. M.Phil International Relations
+14. M.Phil Media Studies
+15. M.Phil Political Science
+16. M.Phil Statistics
+17. M.Phil Urdu",Kinnaird website,
+programme,Doctoral programmes (PhD),programmes; programs; degree; degrees; courses offered; offered; subjects; doctoral; PhD; doctorate,Academic Programmes,Which doctoral (PhD) programmes does Kinnaird offer?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"1. PhD Biotechnology
+2. PhD English
+3. PhD International Relations
+4. PhD Food Science & Human Nutrition",Kinnaird website,
+policy,Grading scale,grade; grades; grading; GPA; CGPA; marks; grade points; grading scale; A+; percentage,Grading and Examination Policy,How are marks converted into grades and grade points?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"| Marks (%) | Grade | Grade Points |
+|---|---|---|
+| 90–100 | A+ | 4.00 |
+| 85–89 | A | 3.89 |
+| 80–84 | A− | 3.67 |
+| 76–79 | B+ | 3.33 |
+| 73–75 | B | 3.00 |
+| 70–72 | B− | 2.67 |
+| 66–69 | C+ | 2.33 |
+| 63–65 | C | 2.00 |
+| 60–62 | C− | 1.67 |
+| 56–59 | D+ | 1.33 |
+| 53–55 | D | 1.00 |
+| 50–52 | D− | 0.67 |
+| 0–49 | F | 0.00 |",Kinnaird website,
+policy,Minimum CGPA and academic probation,grade; grades; grading; GPA; CGPA; marks; minimum CGPA; probation; academic probation; dropped; below 2.5; CGPA kam,Grading and Examination Policy,"What is the minimum CGPA, and what is academic probation?",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"| Requirement | Undergraduate | Postgraduate |
+|---|---|---|
+| Minimum CGPA | 2.50 | 3.00 |
+| Academic probation | Below 2.50 | Below 3.00 |
+
+If a student fails to maintain the required CGPA, she is placed on academic probation for the next semester. If she still fails to achieve the required CGPA at the end of that semester, she may be dropped from the programme.",Kinnaird website,
+policy,Honour List and Merit List,grade; grades; grading; GPA; CGPA; marks; honour list; honors; merit list; principal's honour list; 3.90; 3.80; distinction,Grading and Examination Policy,What are the Principal's Honour List and the Merit List?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"- **Principal's Honour List:** students achieving a CGPA of 3.90 or above.
+- **Merit List:** students achieving a CGPA of 3.80 or above.",Kinnaird website,
+policy,Examination rules,grade; grades; grading; GPA; CGPA; marks; examination; exam; exams; midterm; final; assignments; quizzes; fail; F grade; repeat course,Grading and Examination Policy,What are the important examination rules?,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,"- Midterm and final examinations contribute 60% of the total marks.
+- Assignments, quizzes, projects and other assessment activities contribute 40%.
+- Students scoring below 50% receive an F.
+- Students receiving an F must repeat the course.
+- Undergraduate students receiving C+ or below may need to repeat a course if they fail to maintain the required 2.50 CGPA.
+- Graduate students receiving B− or below may need to repeat a course if they fail to maintain the required 3.00 CGPA.",Kinnaird website,
+room,Student Council Room,,Campus Directory,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art A,,Campus Directory,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art B,,Campus Directory,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art C,,Campus Directory,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art D,,Campus Directory,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art E,,Campus Directory,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art F,,Campus Directory,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art G,,Campus Directory,,NOT CONFIRMED,"Arts Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art H,,Campus Directory,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art I,,Campus Directory,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art J,,Campus Directory,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art K,,Campus Directory,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art M,,Campus Directory,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art N,,Campus Directory,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Art P,,Campus Directory,,NOT CONFIRMED,"Arts Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB1,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB2,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB3,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB4,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB5,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB6,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB7,Main Lab,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor. Also known as: Main Lab",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB8,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB34,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB35,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,IT Room,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB9,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB10,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB11,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB12,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB13,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB14,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB15,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Media Lab,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Computer Lab (New Block),,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB20,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Conference Room,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB21,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB22,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB23,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB24,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB27,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB28,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB32,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB33,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB36,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB37,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB30,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB31,,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Exam Cell,Examination Cell,Campus Directory,,NOT CONFIRMED,"New Block (NB), First Floor. Also known as: Examination Cell",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB18,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,NB19,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Fine Arts and Textile Department,,Campus Directory,,NOT CONFIRMED,"New Block (NB), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science Y,,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,BS Research Lab,,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science Z,,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Electronics Room,,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Physics Office,,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Chemistry Lab (inside),,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Chemistry Lab 1 (outside),,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Botany Lab 2 (outside),,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science Staff Room (outside),,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Biochemistry Department (outside),,Campus Directory,,NOT CONFIRMED,"Science Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Department of Education,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science S,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Botany Lab,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Zoology Lab,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science X,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science R,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science V,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Physics Lab 1,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science 6,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science 7,,Campus Directory,,NOT CONFIRMED,"Science Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science 8,,Campus Directory,,NOT CONFIRMED,"Science Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science 9,,Campus Directory,,NOT CONFIRMED,"Science Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science 10,,Campus Directory,,NOT CONFIRMED,"Science Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Science 11,,Campus Directory,,NOT CONFIRMED,"Science Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Lecture Hall A,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 1,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 2,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 3,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 4,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 5,Psychology Lab 1,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), First Floor. Also known as: Psychology Lab 1",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 6,Psychology Lab 2,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), First Floor. Also known as: Psychology Lab 2",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 7,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 8,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Video Conferencing Room,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Computer Lab (Amaltas Block),,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 9,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 10,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 11,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,AML 12,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Lecture Hall B,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Examination Hall,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Radio Station,,Campus Directory,,NOT CONFIRMED,"Amaltas Block (AML), Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 001,,Campus Directory,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 002,,Campus Directory,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 003,,Campus Directory,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 004,,Campus Directory,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 005,,Campus Directory,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 006,,Campus Directory,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 007,,Campus Directory,,NOT CONFIRMED,"LC Block, Ground Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Kinnaird Library,,Campus Directory,,NOT CONFIRMED,"LC Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Digital Library,,Campus Directory,,NOT CONFIRMED,"LC Block, First Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,Biotechnology Lab,,Campus Directory,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 204,,Campus Directory,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 205,,Campus Directory,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 206,,Campus Directory,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 207,,Campus Directory,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 208,,Campus Directory,,NOT CONFIRMED,"LC Block, Second Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 304,,Campus Directory,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 305,,Campus Directory,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 306,,Campus Directory,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 307,,Campus Directory,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 308,,Campus Directory,,NOT CONFIRMED,"LC Block, Third Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 310,Computer Lab (LC Block),Campus Directory,,NOT CONFIRMED,"LC Block, Third Floor. Also known as: Computer Lab (LC Block)",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 404,,Campus Directory,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 405,,Campus Directory,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 406,,Campus Directory,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 407,,Campus Directory,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
+room,LC 408,,Campus Directory,,NOT CONFIRMED,"LC Block, Fourth Floor",NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,NOT CONFIRMED,,Kinnaird Administration,
