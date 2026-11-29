@@ -447,10 +447,18 @@ section[data-testid="stSidebar"] * { color: #FFFFFF; }
 section[data-testid="stSidebar"] input { color: #2B2B2B; }
 section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] * { color: #F3D9DD !important; }
 section[data-testid="stSidebar"] .sub { color: #F3D9DD; }
+section[data-testid="stSidebar"] details, section[data-testid="stSidebar"] details > summary,
+section[data-testid="stSidebar"] details > summary:hover, section[data-testid="stSidebar"] details[open] > summary
+          { background: rgba(255,255,255,0.10) !important; color: #FFFFFF !important; border-color: rgba(255,255,255,0.25) !important; }
 section[data-testid="stSidebar"] button { background: transparent; border: 1px solid rgba(255,255,255,0.4);
           border-radius: 12px; }
 section[data-testid="stSidebar"] button:hover { background: #5E1423; border-color: #FFFFFF; }
 section[data-testid="stSidebar"] div[class*="st-key-topic_"] button { justify-content: flex-start; min-height: 46px; }
+section[data-testid="stSidebar"] [data-testid="stSidebarContent"] { display: flex; flex-direction: column; }
+section[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] { flex: 1 1 auto; display: flex; flex-direction: column; padding-bottom: 1.25rem; }
+section[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] > div { flex: 1 1 auto; display: flex; flex-direction: column; }
+section[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] > div > [data-testid="stVerticalBlock"] { flex: 1 1 auto; }
+section[data-testid="stSidebar"] [data-testid="stLayoutWrapper"]:has(> .st-key-side_mid) { margin-block: auto; }
 .brand { display: flex; align-items: stretch; gap: 12px; margin-bottom: 14px; }
 .brand .name { margin: 0; font-size: 1.6rem; font-weight: 700; line-height: 1.15; }
 .brand .sub { margin: 2px 0 0; font-size: 0.85rem; line-height: 1.3; }
@@ -490,37 +498,38 @@ st.markdown(
 )
 
 with st.sidebar:
-    crest = '<div class="crest"></div>' if logo_data() else ""
-    st.markdown(
-        '<div class="brand">' + crest + '<div class="words"><p class="name">CampusHelp AI</p>'
-        '<p class="sub">A guide for Kinnaird students</p></div></div>',
-        unsafe_allow_html=True,
-    )
-    st.button("FAQs", key="topic_faq", on_click=go, args=("faq",), use_container_width=True)
-    st.button("Contact Us", key="topic_contact", on_click=go, args=("contact",), use_container_width=True)
-    st.markdown("---")
-    with st.expander("What can I help with?"):
-        st.markdown("**I can help with:**\n- Finding the right office for your query\n"
-                    "- Required documents and step-by-step procedures\n"
-                    "- Locating rooms and buildings on campus\n"
-                    "- Fee deadlines and challan details")
-        st.markdown("**I can't help with:**\n- Anything outside Kinnaird student life\n"
-                    "- Health, legal or personal problems (please see university staff)")
-    st.caption("Answers come only from verified Kinnaird information. "
-               "Always double-check important matters with the office.")
-    st.caption("Admissions: " + ADMISSIONS_EMAIL)
-    if st.button("Clear chat"):
-        st.session_state.messages = [{"role": "assistant", "content": WELCOME}]
-        st.session_state.fb_logged = set()
-        st.rerun()
-    if "ADMIN_PASSWORD" in st.secrets:
-        with st.expander("🔒 Team only"):
-            pw = st.text_input("Password", type="password")
-            if pw and pw == st.secrets["ADMIN_PASSWORD"]:
-                for path in (LOG_FILE, FEEDBACK_FILE):
-                    if path.exists():
-                        st.download_button("Download " + path.name, path.read_bytes(),
-                                           file_name=path.name)
+    with st.container(key="side_top"):
+        crest = '<div class="crest"></div>' if logo_data() else ""
+        st.markdown(
+            '<div class="brand">' + crest + '<div class="words"><p class="name">CampusHelp AI</p>'
+            '<p class="sub">A guide for Kinnaird students</p></div></div>',
+            unsafe_allow_html=True,
+        )
+    with st.container(key="side_mid"):
+        st.button("Ask a question", key="topic_ask", on_click=go, args=("ask",), use_container_width=True)
+        st.button("FAQs", key="topic_faq", on_click=go, args=("faq",), use_container_width=True)
+        st.button("Contact Us", key="topic_contact", on_click=go, args=("contact",), use_container_width=True)
+    with st.container(key="side_bottom"):
+        with st.expander("What can I help with?"):
+            st.markdown("**I can help with:**\n- Offices and procedures\n- Documents, fees and deadlines\n"
+                        "- Rooms and buildings\n- Programmes and grading")
+            st.markdown("**I can't help with:**\n- Topics outside Kinnaird student life\n"
+                        "- Health, legal or personal matters")
+        st.caption("Answers come only from verified Kinnaird information. "
+                   "Always double-check important matters with the office.")
+        st.caption("Admissions: " + ADMISSIONS_EMAIL)
+        if st.button("Clear chat"):
+            st.session_state.messages = [{"role": "assistant", "content": WELCOME}]
+            st.session_state.fb_logged = set()
+            st.rerun()
+        if "ADMIN_PASSWORD" in st.secrets:
+            with st.expander("🔒 Team only"):
+                pw = st.text_input("Password", type="password")
+                if pw and pw == st.secrets["ADMIN_PASSWORD"]:
+                    for path in (LOG_FILE, FEEDBACK_FILE):
+                        if path.exists():
+                            st.download_button("Download " + path.name, path.read_bytes(),
+                                               file_name=path.name)
 
 st.markdown('<div class="topbar"><h2>%s</h2></div>' % VIEW_TITLES[view], unsafe_allow_html=True)
 
