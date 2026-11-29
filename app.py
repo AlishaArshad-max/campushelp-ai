@@ -517,7 +517,6 @@ with st.sidebar:
                         "- Health, legal or personal matters")
         st.caption("Answers come only from verified Kinnaird information. "
                    "Always double-check important matters with the office.")
-        st.caption("Admissions: " + ADMISSIONS_EMAIL)
         if st.button("Clear chat"):
             st.session_state.messages = [{"role": "assistant", "content": WELCOME}]
             st.session_state.fb_logged = set()
@@ -545,30 +544,17 @@ if view == "ask":
         handle_question(client, entries, question)
 
 elif view == "faq":
-    st.button("← Back to chat", key="back_faq", on_click=go, args=("ask",))
     items = faq_items(entries)
-    query = st.text_input("Search the FAQs", placeholder="e.g. transcript, hostel, CGPA")
-    if query.strip():
-        hits = find_entries(query, items, limit=8)
-        if hits:
-            for e in hits:
-                with st.expander(e["question"]):
-                    st.caption("Section: " + e["category"].strip())
-                    render_answer(e)
-        else:
-            st.info("No FAQ matches that search. Try different words, or ask the chat.")
+    section = st.pills("Section", FAQ_SECTIONS, selection_mode="single", default=FAQ_SECTIONS[0],
+                       key="faq_section", label_visibility="collapsed") or FAQ_SECTIONS[0]
+    if section == "Campus Directory":
+        show_directory(entries)
     else:
-        section = st.pills("Section", FAQ_SECTIONS, selection_mode="single", default=FAQ_SECTIONS[0],
-                           key="faq_section", label_visibility="collapsed") or FAQ_SECTIONS[0]
-        if section == "Campus Directory":
-            show_directory(entries)
-        else:
-            for e in [i for i in items if i["category"].strip() == section]:
-                with st.expander(e["question"]):
-                    render_answer(e)
+        for e in [i for i in items if i["category"].strip() == section]:
+            with st.expander(e["question"]):
+                render_answer(e)
 
 else:
-    st.button("← Back to chat", key="back_contact", on_click=go, args=("ask",))
     with st.container(border=True):
         st.markdown("**Address**  \n" + ADDRESS)
         st.markdown("**Telephone**  \n" + PHONE)
