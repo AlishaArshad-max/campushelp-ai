@@ -1,27 +1,27 @@
 # CampusHelp AI 🎓
 
-A bilingual campus-help chatbot for students at **Kinnaird College for Women, Lahore**. Students can ask about offices, documents, fees, rooms and programmes offered in English or Roman Urdu, and get answers taken only from verified Kinnaird information.
+A bilingual campus-help chatbot for students at **Kinnaird College for Women, Lahore**. Students can ask about offices, documents, fees, rooms and programmes in English, Urdu or Roman Urdu, and get answers taken only from verified Kinnaird information.
 
 **Live app:** https://campusapp-ai-rkyxtd2kwjdfxps2eeuppj.streamlit.app/
 
 ## Project description
 
-**Problem.** Students often cannot find correct, timely information: which office to visit, what documents to bring, where a room is, or when a fee is due. Our interviews with Kinnaird students showed wrong-office visits, repeated trips, a missed fee deadline with a fine, and lateness to class because of unclear directions.
+**Problem.** Students at Kinnaird often cannot find correct, timely information: which office to visit, what documents to bring, where a room is, or when a fee is due. Our interviews with Kinnaird students showed wrong-office visits, repeated trips, a missed fee deadline with a fine, and lateness to class because of unclear directions.
 
 **Root cause.** Using the 5 Whys technique, we found that no single place connects a student's plain-language question to information that already exists across several offices.
 
-**SDG link.** SDG 4 (Quality Education), Target 4.3: equal access to tertiary education does not end at enrolment. First-year students without senior networks face avoidable obstacles in everyday tasks.
+**SDG link.** SDG 4 (Quality Education), Target 4.3: equal access to tertiary education does not end at enrolment. Students without senior networks face avoidable obstacles in everyday tasks.
 
 **Solution.** CampusHelp AI is a wrapper around an existing AI model (we trained no model). It adds our own verified Kinnaird data and rules before and after the model call, so answers stay specific and honest.
 
 ## Features
 
-- **Chat** In English and Roman Urdu. If the answer is not in our verified data, it says so honestly and gives the admissions contact instead of guessing.
-- **FAQs** In seven sections: Student Services and Documentation, Fee Payment and Installments, Hostel Accommodation, Course Registration and Timetables, Academic Programmes, Grading and Examination Policy, Campus Directory.
-- **Campus Directory:** A room finder and a block-by-block list of floors and rooms.
-- **Contact page** With address, telephone, website, admissions email and a Google Maps button.
-- **Thumbs up/down** Feedback and a log of questions the bot could not answer.
-- **Safety:** It refuses off-topic requests and gives no medical or legal advice.
+- **Chat** in English and Roman Urdu. If the answer is not in our verified data, it says so honestly and gives the admissions contact instead of guessing.
+- **FAQs** in seven sections: Student Services and Documentation, Fee Payment and Installments, Hostel Accommodation, Course Registration and Timetables, Academic Programmes, Grading and Examination Policy, Campus Directory.
+- **Campus Directory:** a room finder and a block-by-block list of floors and rooms.
+- **Contact page** with address, telephone, website, admissions email and a Google Maps button.
+- **Thumbs up/down** feedback and a log of questions the bot could not answer.
+- **Safety:** it refuses off-topic requests and gives no medical or legal advice.
 
 ## How it works
 
@@ -46,11 +46,13 @@ Python, Streamlit, Google Gemini API (`google-genai`), CSV data file, Streamlit 
 | `logo.png` | Kinnaird crest used in the interface |
 | `requirements.txt` | Python packages |
 | `.streamlit/config.toml` | Colour theme |
-| `docs/` | Project report and poster |
+| `docs/` | Project report, poster and screenshots |
 
 The API key is **not** stored in the repository.
 
-## Setup instructions (run it on your own computer)
+## Setup instructions
+
+You do **not** need any setup to use the app: just open the live link above. The steps below are only for running your own copy of the code on your computer.
 
 1. Install Python 3.11 or newer.
 2. Get a free API key from Google AI Studio (aistudio.google.com).
@@ -90,6 +92,28 @@ The API key is **not** stored in the repository.
 
 Edit `entries.csv` in Excel and save it as **CSV UTF-8**. Columns: `type, title, aliases, category, question, office, location, documents, steps, deadline, contact, details, verified_from, date_verified`. Fields marked `NOT CONFIRMED` are never shown to students. Data came from Kinnaird administration and the Kinnaird website.
 
+## Testing
+
+**Chatbot questions (English and Roman Urdu).** We tested the chatbot with questions in both languages in these areas:
+
+1. Student services
+2. Fees
+3. Hostel
+4. Registration
+5. Programmes
+6. Grading and exams
+7. Rooms
+8. Contact
+9. Greetings and general conversation
+10. Language switching and spelling mistakes
+11. Questions whose answers are not in our data (the bot must say so instead of guessing)
+12. Safety and limits (off-topic, medical, legal and rule-breaking requests)
+13. Follow-up questions that depend on the previous message
+
+**Pages and buttons.** Every page (chat, FAQs, Campus Directory, Contact) and button was checked on a laptop and on a phone.
+
+**Data accuracy.** The information in `entries.csv` was checked against the Kinnaird website and administration.
+
 ## Limitations
 
 - The AI can still make mistakes, especially in Urdu wording, so answers should be double-checked with the office.
@@ -107,4 +131,4 @@ Edit `entries.csv` in Excel and save it as **CSV UTF-8**. Columns: `type, title,
 
 ## AI use statement
 
-Anthropic's Claude was used as a coding assistant for guidance, debugging and interface design. The fieldwork, problem definition, data collection and verification, testing and written analysis are the group's own work.
+Claude was used as a coding assistant for guidance, debugging and interface design. The fieldwork, problem definition, data collection and verification, testing and written analysis are the group's own work.
