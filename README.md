@@ -1,6 +1,6 @@
 # CampusHelp AI 🎓
 
-A bilingual campus-help chatbot for students at **Kinnaird College for Women, Lahore**. Students can ask about offices, documents, fees, rooms and programmes in English, Urdu or Roman Urdu, and get answers taken only from verified Kinnaird information.
+A bilingual campus-help chatbot for students at **Kinnaird College for Women, Lahore**. Students can ask about offices, documents, fees, rooms and programmes offered in English or Roman Urdu, and get answers taken only from verified Kinnaird information.
 
 **Live app:** https://campusapp-ai-rkyxtd2kwjdfxps2eeuppj.streamlit.app/
 
